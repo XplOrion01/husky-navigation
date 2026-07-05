@@ -16,7 +16,10 @@ husky = p.loadURDF("husky/husky.urdf")
 
 controller = DriveController(husky)
 
-controller.set_speed(8)
+controller.stop()
+#controller.turn_left(5)
+#controller.turn_right(5)
+#controller.backward(5)
 
 while True:
 
